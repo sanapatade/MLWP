@@ -1,0 +1,7 @@
+                count  math_avg  reading_avg  writing_avg  pass_math_rate
+race/ethnicity                                                           
+group A            89      61.6         64.7         62.7            94.4
+group B           190      63.5         67.4         65.6            94.7
+group C           319      64.5         69.1         67.8            95.3
+group D           262      67.4         70.0         70.1            97.7
+group E           140      73.8         73.0         71.4            97.1
